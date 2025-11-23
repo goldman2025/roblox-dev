@@ -7,3 +7,5 @@ if [ -f "rojo.pid" ]; then
 else
     echo "Rojo server is not running."
 fi
+pkill -9 -f rojo
+echo "Forced kill of any remaining rojo processes."
