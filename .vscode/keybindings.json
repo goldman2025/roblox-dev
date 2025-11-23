@@ -1,11 +1,11 @@
 [
     {
-        "key": "f5",
+        "key": "alt+f5",
         "command": "workbench.action.tasks.runTask",
         "args": "Start Rojo"
     },
     {
-        "key": "f6",
+        "key": "alt+f6",
         "command": "workbench.action.tasks.runTask",
         "args": "Stop Rojo"
     }
